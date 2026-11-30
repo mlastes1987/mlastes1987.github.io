@@ -47,6 +47,11 @@ The earlier captures come from `C:/Odysselya/odysselya2/work/qa/english-preview/
 - `covers/unitron.jpg` is the Japanese front cover. [LaunchBox image listing](https://gamesdb.launchbox-app.com/games/images/77631-kikou-seiki-unitron-sono-tsuide-hikari-umareru-chi-yori)
 - The main menu, prologue, and battle screenshots come from `C:/unitron/build/qa/` in the English preview.
 
+## Brave Saga
+
+- `covers/brave-saga.jpg` is the Japanese PlayStation front cover. [LaunchBox image listing](https://gamesdb.launchbox-app.com/games/images/108056-shin-sedai-robot-senki-brave-saga)
+- The two-line font test and title screen come from `C:/bravesaga/work/qa/opening-font/f004000.png` and `C:/bravesaga/work/qa/title-menu/f002100.png`, respectively.
+
 ## Illustrations
 
 The Emerald Earth Fire title screen comes from the project’s v0.4-beta emulator capture at `C:/EmeraldEarthFire/docs/images/earth-fire-v0.4-beta/title-screen-v0.4-beta.png`. The favicon is an original SVG letter mark.

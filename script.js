@@ -2,6 +2,12 @@
 
 // Keep these notes in sync with the visible cards. Status is a dated snapshot.
 const projects = {
+  'brave-saga': {
+    title: 'Shin Sedai Robot Senki: Brave Saga',
+    body: `<p>English fan translation in early development for the original PlayStation game.</p><p>The first font test displays two translated lines in the opening crawl using a proportional bitmap font. The test runs in PCSX-Redux with a Lua hook. Work on the dialogue renderer, script insertion, and a playable patch is still ahead.</p>`,
+    links: [],
+    checked: 'November 29, 2026'
+  },
   odysselya: {
     title: 'Shinseiki Odysselya',
     body: `<p>English v0.9 is the first public beta of the fan translation for VIC TOKAI’s 1993 Super Famicom RPG. It includes the English opening, all 5,301 extracted dialogue entries, translated menus, and updated battle cries.</p><p>The download includes a BPS patch, an English walkthrough through Chapter 4, and the labeled 550 BC world map. Apply the patch to a clean, unheadered Japanese copy of Shinseiki Odysselya.</p><p>Press Select+B during free movement to open Assist and adjust random encounters, battle EXP, or gold. Later chapters still need broader playtesting, and some title, chapter, and credits graphics remain in Japanese. The gallery shows development captures. The translation was made with extensive AI assistance, and playtesting feedback is welcome.</p>`,
@@ -25,6 +31,14 @@ const projects = {
   }
 };
 const galleries = {
+  'brave-saga': {
+    title: 'Shin Sedai Robot Senki: Brave Saga',
+    pixel: true,
+    shots: [
+      ['brave-saga-english-opening.png', 'Two English lines in the opening crawl, captured during the font test in PCSX-Redux.'],
+      ['brave-saga-title.png', 'The original Japanese PlayStation title screen.']
+    ]
+  },
   unitron: {
     title: 'Kikou Seiki Unitron',
     pixel: true,
@@ -75,7 +89,7 @@ document.querySelector('#gallery-next').addEventListener('click',()=>changeShot(
 galleryDialog.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'){event.preventDefault();changeShot(-1);}if(event.key==='ArrowRight'){event.preventDefault();changeShot(1);}});
 document.querySelectorAll('.details-trigger').forEach(button=>button.addEventListener('click',()=>{
   const project=projects[button.dataset.project];lastTrigger=button;
-  document.querySelector('#notes-content').innerHTML=`<h2 id="notes-title">${project.title}</h2>${project.body}<div class="note-links">${project.links.map(([label,url])=>`<a href="${url}">${label} ↗</a>`).join('')}</div><p class="note-date">Status checked November 23, 2026</p>`;
+  document.querySelector('#notes-content').innerHTML=`<h2 id="notes-title">${project.title}</h2>${project.body}<div class="note-links">${project.links.map(([label,url])=>`<a href="${url}">${label} ↗</a>`).join('')}</div><p class="note-date">Status checked ${project.checked ?? 'November 23, 2026'}</p>`;
   notesDialog.showModal();
 }));
 for(const dialog of [galleryDialog,notesDialog]){
