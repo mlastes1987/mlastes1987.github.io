@@ -4,8 +4,9 @@
 const projects = {
   'brave-saga': {
     title: 'Shin Sedai Robot Senki: Brave Saga',
-    body: `<p>The local Chapter 1 patch includes four translated crawl cards, selected title and save/load labels, and all 148 reviewed Chapter 1 story blocks. It also translates battle commands, shared combat labels, and chapter-specific unit and weapon names.</p><p>Emulator checks reached the playable battle and its aftermath. Chapters 2–4 have reviewed drafts awaiting insertion. The gallery includes the earlier two-line font test.</p>`,
-    links: []
+    body: `<p>The local Chapter 2 patch includes four English crawl cards, 18 post-crawl prologue blocks, 148 Chapter 1 blocks, and 179 Chapter 2 blocks. The compact English font is used for dialogue, shared menus, and battle text.</p><p>Emulator checks verified the end of the prologue, the transition into Chapter 2, and timed pauses in the parade. Chapters 3 and 4 have reviewed drafts awaiting insertion. The gallery includes the earlier two-line font test.</p>`,
+    links: [],
+    checked: 'December 2, 2026'
   },
   odysselya: {
     title: 'Shinseiki Odysselya',
@@ -17,7 +18,7 @@ const projects = {
       ['Community', 'https://discord.gg/DwR2jxj5b']
     ]
   },
-  srw: { title: 'Super Robot Wars HD', body: `<p>English translation of Super Robot Taisen HD / Super Robot Wars HD, including story and battle dialogue, menus, unit information, and artwork.</p><h3>Current playtest builds</h3><ul><li><strong>PS3:</strong> 0.1.12-preview for Japanese NPJB00514 in RPCS3, with a Windows patcher.</li><li><strong>PS Vita:</strong> 0.1.13-vita-preview for PCSG00260, packaged as a rePatch overlay.</li></ul><p>The November 30 previews improve spacing for Mountain and HQ in the MAP strip and Out and In beside the zoom arrows. Both builds display English Spirit Commands headings and fit the two reported Zssa persuasion quotes into the visible dialogue rows. Ask about build availability on Discord. Vita hardware compatibility still needs confirmation. The gallery shows PS3 / RPCS3 captures.</p>`, links: [['Project & guides','https://github.com/mlastes1987/SRTHD-En'],['Get test builds','https://discord.gg/DwR2jxj5b'],['Report a bug','https://github.com/mlastes1987/SRTHD-En/issues']] },
+  srw: { title: 'Super Robot Wars HD', body: `<p>English translation of Super Robot Taisen HD / Super Robot Wars HD, including story and battle dialogue, menus, unit information, and artwork.</p><h3>Current playtest builds</h3><ul><li><strong>PS3:</strong> 0.1.13-preview for Japanese NPJB00514 in RPCS3, with a Windows patcher.</li><li><strong>PS Vita:</strong> 0.1.14-vita-preview for PCSG00260, packaged as a rePatch overlay.</li></ul><p>The December 2 previews show persistent spirit effects in fixed slots in Unit Stats and the battle forecast, using short English codes such as Fo for Focus and Fl for Flash. Both previews shorten weapon category labels, use A / L / W / S for the terrain legend, and correct the spelling of Alpha Azieru in two battle lines. Ask about build availability on Discord. Vita hardware compatibility still needs confirmation. The gallery shows PS3 / RPCS3 captures.</p>`, links: [['Project & guides','https://github.com/mlastes1987/SRTHD-En'],['Get test builds','https://discord.gg/DwR2jxj5b'],['Report a bug','https://github.com/mlastes1987/SRTHD-En/issues']], checked: 'December 2, 2026' },
   emerald: { title: 'Emerald Earth Fire', body: `<p>A Pokémon Emerald decompilation ROM hack based on RHH’s <strong>pokeemerald-expansion 1.17.0</strong>.</p><p>The source builds the two-region adventure. After the Hoenn League, players can travel from Lilycove to Vermilion, receive a Kanto starter, earn a separate set of badges, and visit the Sevii Islands.</p><p>The v0.4-beta build adds a red-sky Rayquaza title screen and fixes regional progression and save handling. Birch offers Sprigatito, Chimchar, or Sobble. A new game starts with 35,000 Pokédollars and supplies in the bedroom PC. DexNav becomes available after receiving the Pokédex. The integration check passed 5,177 headless tests, and a separate emulator check verified the title animation and transition to the main menu. A full Hoenn-to-Kanto playthrough is still pending. The public repository provides source and build instructions.</p><p>Credit to RHH, pokeemerald-expansion contributors, and pret’s Pokémon Emerald decompilation.</p>`, links: [['Project source','https://github.com/mlastes1987/EmeraldEarthFire'],['v0.4-beta changelog','https://github.com/mlastes1987/EmeraldEarthFire/blob/master/docs/changelogs/earth-fire-v0.4-beta.md'],['Upstream engine','https://github.com/rh-hideout/pokeemerald-expansion']] },
   'odysselya-ii': {
     title: 'Shinseiki Odysselya II',
@@ -26,8 +27,9 @@ const projects = {
   },
   unitron: {
     title: 'Kikou Seiki Unitron',
-    body: `<p>English fan translation in development for the Neo Geo Pocket Color RPG. The preview uses a proportional font adapted from the Shinseiki Odysselya translation.</p><p>The latest local preview covers the main story through Yggdrasil’s core and the Agastia sequence, plus the Albaris Palace visits, Faina’s 50-question quiz, and related town and merchant scenes. It translates the battle interface and all named equipment catalogue entries. Some optional scenes, enemy names and moves, and partner-specific battle dialogue remain in progress.</p><p>The public repository has IPS patch build instructions. The gallery shows earlier preview captures.</p>`,
-    links: [['Project & build instructions', 'https://github.com/mlastes1987/unitron']]
+    body: `<p>English fan translation in development for the Neo Geo Pocket Color RPG. The preview uses a proportional font adapted from the Shinseiki Odysselya translation.</p><p>The latest local preview covers the main story through Yggdrasil’s core and the Agastia sequence, plus the Albaris Palace visits, Faina’s 50-question quiz, and related town and merchant scenes. The updated preview also translates World Map destinations and checkpoint choices, Albaris location labels, the shrine status display, parts shop menus and dialogue, and enemy names and moves. The prologue crawl has improved spacing, and saving and reloading were verified in Beetle NeoPop. Some optional scenes and partner-specific battle dialogue remain in progress.</p><p>The public repository has IPS patch build instructions. The gallery shows earlier preview captures.</p>`,
+    links: [['Project & build instructions', 'https://github.com/mlastes1987/unitron']],
+    checked: 'December 2, 2026'
   }
 };
 const galleries = {
@@ -89,7 +91,7 @@ document.querySelector('#gallery-next').addEventListener('click',()=>changeShot(
 galleryDialog.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'){event.preventDefault();changeShot(-1);}if(event.key==='ArrowRight'){event.preventDefault();changeShot(1);}});
 document.querySelectorAll('.details-trigger').forEach(button=>button.addEventListener('click',()=>{
   const project=projects[button.dataset.project];lastTrigger=button;
-  document.querySelector('#notes-content').innerHTML=`<h2 id="notes-title">${project.title}</h2>${project.body}<div class="note-links">${project.links.map(([label,url])=>`<a href="${url}">${label} ↗</a>`).join('')}</div><p class="note-date">Status checked November 30, 2026</p>`;
+  document.querySelector('#notes-content').innerHTML=`<h2 id="notes-title">${project.title}</h2>${project.body}<div class="note-links">${project.links.map(([label,url])=>`<a href="${url}">${label} ↗</a>`).join('')}</div><p class="note-date">Status checked ${project.checked ?? 'November 30, 2026'}</p>`;
   notesDialog.showModal();
 }));
 for(const dialog of [galleryDialog,notesDialog]){
