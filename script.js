@@ -4,27 +4,40 @@
 const projects = {
   'brave-saga': {
     title: 'Shin Sedai Robot Senki: Brave Saga',
-    body: `<p>The local test includes the English prologue, Chapters 1–5, and 80 translated chapter and side-story title cards. English drafts reach Chapter 30, including the Chapter 20 route choice and both the Goldran and Might Gaine routes through Chapters 21 and 22. The latest two chapters add 179 translated dialogue blocks, including alternate battle outcomes. Chapters 6–30 still need insertion and playtesting.</p><p>Emulator checks reached the first battle from a cold boot and sampled Chapters 4 and 5 with scene jumps. Full playthroughs of those chapters are pending. The gallery includes the original two-line font test, newer story captures, and an English title card.</p>`,
+    body: `<p>The local full-script build includes 8,167 translated blocks and cards across the prologue, main campaign, both Chapter 20 routes, epilogue, all 30 side stories, and eight additional conversations. It also includes 80 English chapter and side-story title cards.</p><p>Emulator checks reached Chapter 1 from a cold boot and sampled late-game scenes, including a four-pause dialogue and the last Dagwon conversation. Reapplying the BPS reproduced the test image. Full playthroughs and save/load testing are pending.</p>`,
     links: [['Project & progress', 'https://github.com/mlastes1987/brave-saga-psx']],
-    checked: 'December 3, 2026'
+    checked: 'December 5, 2026'
+  },
+  'brave-saga-ii': {
+    title: 'Brave Saga II',
+    body: `<p>The private v0.1 playtest covers both discs. It includes five English opening crawl cards, 2,458 dialogue blocks from the prologue, tutorial, and selected Chapter 1–3 events, all 12 chapter title cards, and the Gaigar Claw weapon label.</p><p>Both discs passed emulator boot checks. PCSX-Redux checks covered the opening, the tutorial weapon menu, and selected Chapter 2 and 3 scenes. Normal chapter transitions, populated saves, disc swaps, and original hardware still need testing.</p>`,
+    links: [['Project progress', 'https://github.com/mlastes1987/brave-saga-psx#brave-saga-ii']],
+    checked: 'December 5, 2026'
+  },
+  'ridegear-guybrave': {
+    title: 'Ridegear Guybrave',
+    body: `<p>English drafts cover 1,898 entries, including main story and town dialogue, menus, and equipment labels. The pilot uses the Lil’ Manster dialogue font with variable-width spacing for 30 English entries.</p><p>Emulator checks verified training, selected Memory Card prompts, and Colosseum screens. The revised local test fixes a loading-screen hang and reaches the briefing room in DuckStation. Full-script insertion is pending.</p>`,
+    links: [['Project progress', 'https://github.com/mlastes1987/ridegear-guybrave-psx']],
+    checked: 'December 5, 2026'
   },
   odysselya: {
     title: 'Shinseiki Odysselya',
-    body: `<p>English v0.9 is the first public release of the fan translation for VIC TOKAI’s 1993 Super Famicom RPG. It includes the English opening, all 5,301 extracted dialogue entries, translated menus, and updated battle cries.</p><p>The v0.9 ZIP includes the BPS patch, the guide through Chapter 4, and the labeled 550 BC world map. The separately downloadable PDF covers the full story through the credits. Apply the patch to a clean, unheadered Japanese copy of Shinseiki Odysselya.</p><p>Press Select+B during free movement to open Assist and adjust random encounters, battle EXP, or gold. Later chapters still need broader playtesting, and some title, chapter, and credits graphics remain in Japanese. The gallery shows development captures. The translation was made with extensive AI assistance, and playtesting feedback is welcome.</p>`,
+    body: `<p>The v0.91 public release fixes garbled window borders after saving to the third slot and polishes 19 dialogue entries. The patch includes the English opening, all 5,301 extracted dialogue entries, translated menus, and updated battle cries.</p><p>The v0.91 ZIP includes the BPS patch, complete walkthrough, and labeled 550 BC world map. Apply the patch to a clean, unheadered Japanese copy of Shinseiki Odysselya.</p><p>Press Select+B during free movement to open Assist and adjust random encounters, battle EXP, or gold. Later chapters still need broader playtesting, and some title, chapter, and credits graphics remain in Japanese. The gallery shows development captures. The translation was made with extensive AI assistance, and playtesting feedback is welcome.</p>`,
     links: [
-      ['v0.9 release & download', 'https://github.com/mlastes1987/odysselya-eng/releases/tag/v0.9'],
+      ['v0.91 release & download', 'https://github.com/mlastes1987/odysselya-eng/releases/tag/v0.91'],
       ['Full walkthrough PDF', 'https://github.com/mlastes1987/odysselya-eng/releases/download/v0.9/Shinseiki-Odysselya-English-Walkthrough.pdf'],
       ['Project page', 'https://github.com/mlastes1987/odysselya-eng'],
       ['Community', 'https://discord.gg/DwR2jxj5b']
-    ]
+    ],
+    checked: 'December 5, 2026'
   },
-  srw: { title: 'Super Robot Wars HD', body: `<p>English translation of Super Robot Taisen HD / Super Robot Wars HD, including story and battle dialogue, menus, unit information, and artwork.</p><h3>Current playtest builds</h3><ul><li><strong>PS3:</strong> 0.1.17-preview for Japanese NPJB00514 in RPCS3, with a Windows patcher.</li><li><strong>PS Vita:</strong> 0.1.18-vita-preview for PCSG00260, packaged as a rePatch overlay.</li></ul><p>The story and unit dialogue review is complete, with 4,134 revised entries. The text audit found that all 4,979 battle quote rows fit on one two-row page. The attack menu now shows Select Weapon in English, and the Ranged upgrade uses consistent wording across the item, description, and pickup message.</p><p>Automated text and package checks passed, and both emulator installs matched their manifests. The revised scenes still need an in-game pass, and Vita hardware testing is pending. Ask about build availability on Discord. The gallery shows PS3 / RPCS3 captures.</p>`, links: [['Project & guides','https://github.com/mlastes1987/SRTHD-En'],['Get test builds','https://discord.gg/DwR2jxj5b'],['Report a bug','https://github.com/mlastes1987/SRTHD-En/issues']], checked: 'December 3, 2026' },
+  srw: { title: 'Super Robot Wars HD', body: `<p>English translation of Super Robot Taisen HD / Super Robot Wars HD, including story and battle dialogue, menus, unit information, and artwork.</p><h3>Current playtest builds</h3><ul><li><strong>PS3:</strong> 0.1.19-preview for Japanese NPJB00514 in RPCS3, with a Windows patcher.</li><li><strong>PS Vita:</strong> 0.1.20-vita-preview for PCSG00260, packaged as a rePatch overlay.</li></ul><p>The latest previews reflow the stage-clear save prompt and Part 2 unlock messages. Team assembly now shows Select Team Members, and a shorter intermission line fits larger episode and turn counts. Names use Zeta Gundam, Waverider Crash, and Pikadron. The earlier story and unit dialogue review revised 4,134 entries.</p><p>Automated text and package checks passed, and both emulator installs matched their manifests. The revised scenes still need an in-game pass, and Vita hardware testing is pending. Ask about build availability on Discord. The gallery shows PS3 / RPCS3 captures.</p>`, links: [['Project & guides','https://github.com/mlastes1987/SRTHD-En'],['Get test builds','https://discord.gg/DwR2jxj5b'],['Report a bug','https://github.com/mlastes1987/SRTHD-En/issues']], checked: 'December 5, 2026' },
   emerald: { title: 'Emerald Earth Fire', body: `<p>A Pokémon Emerald decompilation ROM hack based on RHH’s <strong>pokeemerald-expansion 1.17.0</strong>.</p><p>The source builds the two-region adventure. After the Hoenn League, players can travel from Lilycove to Vermilion, receive a Kanto starter, earn a separate set of badges, and visit the Sevii Islands.</p><p>The v0.4-beta build adds a red-sky Rayquaza title screen and fixes regional progression and save handling. Birch offers Sprigatito, Chimchar, or Sobble. A new game starts with 35,000 Pokédollars and supplies in the bedroom PC. DexNav becomes available after receiving the Pokédex. The integration check passed 5,177 headless tests, and a separate emulator check verified the title animation and transition to the main menu. A full Hoenn-to-Kanto playthrough is still pending. The public repository provides source and build instructions.</p><p>The December 2 playtest rebalances early Hoenn encounters through the first Slateport visit. Most opponents keep their original levels, with difficulty adjusted through moves, held items, and team composition. Both Rock Gyms have updated teams, and Roxanne and Brock explain that TM39 is reusable.</p><p>After clearing both Leagues, inspect the Network Machine at the One Island Pokémon Center for the opening clue in Sevii Concord. Later island chapters are planned. The project guide explains how to apply the playtest BPS patch.</p><p>Credit to RHH, pokeemerald-expansion contributors, and pret’s Pokémon Emerald decompilation.</p>`, links: [['Playtest & patch guide','https://github.com/mlastes1987/EmeraldEarthFire#december-2-2026-playtest'],['Project source','https://github.com/mlastes1987/EmeraldEarthFire'],['v0.4-beta changelog','https://github.com/mlastes1987/EmeraldEarthFire/blob/master/docs/changelogs/earth-fire-v0.4-beta.md'],['Upstream engine','https://github.com/rh-hideout/pokeemerald-expansion']], checked: 'December 3, 2026' },
   'odysselya-ii': {
     title: 'Shinseiki Odysselya II',
-    body: `<p>English translation in progress for the Super Famicom sequel.</p><p>The December 2 internal playtest has English for all 6,758 entries in the current script index. It translates 42 boss names in target labels and defeat notices, displays item reward banners in English, and cleans up spacing around speaker names such as Erg and Leon. All 23 automated checks passed, and a cold boot reached the Sparta exit in the emulator. Later scenes still need a normal playthrough, and battle effects, graphics, and credits remain in development.</p><p>The gallery shows earlier captures of the Sparta dialogue and field menus. The shared project repository tracks both games, and the sequel patch is forthcoming.</p>`,
+    body: `<p>English translation in progress for the Super Famicom sequel.</p><p>The December 4 internal playtest has English for all 6,758 indexed entries. It improves name spacing in battle, Status, and save and load screens. Chest messages display punctuation after the item name. Magic victory captions show complete English lines when a school is learned or levels up. All 23 automated checks passed, and the opening was tested through the Sparta exit. Later scenes still need a normal playthrough.</p><p>The gallery shows earlier captures of the Sparta dialogue and field menus. The shared project repository tracks both games, and the sequel patch is forthcoming.</p>`,
     links: [['Shared project page', 'https://github.com/mlastes1987/odysselya-eng#project-status']],
-    checked: 'December 2, 2026'
+    checked: 'December 5, 2026'
   },
   unitron: {
     title: 'Kikou Seiki Unitron',
@@ -43,6 +56,23 @@ const galleries = {
       ['brave-saga-chapter-4-carla.png', 'Carla reports that Gust has gone down to Earth in Chapter 4.'],
       ['brave-saga-chapter-5-rooftop.png', 'Baan asks Shunpei about his classmates in Chapter 5.'],
       ['brave-saga-chapter-2-title-card.png', 'The English Chapter 2 title card reads “A Brave’s Mission.”']
+    ]
+  },
+  'brave-saga-ii': {
+    title: 'Brave Saga II',
+    pixel: true,
+    shots: [
+      ['brave-saga-ii-chapter-2.png', 'Chirico speaks in English during a Chapter 2 scene.'],
+      ['brave-saga-ii-chapter-3.png', 'Flash speaks in English during a Chapter 3 scene.'],
+      ['brave-saga-ii-gaigar-claw.png', 'The tutorial weapon menu shows Gaigar Claw in English.']
+    ]
+  },
+  'ridegear-guybrave': {
+    title: 'Ridegear Guybrave',
+    pixel: true,
+    shots: [
+      ['ridegear-guybrave-training.png', 'Variable-width English dialogue in the opening training scene.'],
+      ['ridegear-guybrave-colosseum.png', 'An English description of Ken’s Ridegear in the Colosseum.']
     ]
   },
   unitron: {
