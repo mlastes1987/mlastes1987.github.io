@@ -2,18 +2,6 @@
 
 // Keep these notes in sync with the visible cards. Status is a dated snapshot.
 const projects = {
-  'brave-saga': {
-    title: 'Shin Sedai Robot Senki: Brave Saga',
-    body: `<p>The local full-script build includes 8,167 translated blocks and cards across the prologue, main campaign, both Chapter 20 routes, epilogue, all 30 side stories, and eight additional conversations. It also includes 80 English chapter and side-story title cards.</p><p>Emulator checks reached Chapter 1 from a cold boot and sampled late-game scenes, including a four-pause dialogue and the last Dagwon conversation. Reapplying the BPS reproduced the test image. Full playthroughs and save/load testing are pending.</p>`,
-    links: [['Project & progress', 'https://github.com/mlastes1987/brave-saga-psx']],
-    checked: 'December 5, 2026'
-  },
-  'brave-saga-ii': {
-    title: 'Brave Saga II',
-    body: `<p>The private v0.1 playtest covers both discs. It includes five English opening crawl cards, 2,458 dialogue blocks from the prologue, tutorial, and selected Chapter 1–3 events, all 12 chapter title cards, and the Gaigar Claw weapon label.</p><p>Both discs passed emulator boot checks. PCSX-Redux checks covered the opening, the tutorial weapon menu, and selected Chapter 2 and 3 scenes. Normal chapter transitions, populated saves, disc swaps, and original hardware still need testing.</p>`,
-    links: [['Project progress', 'https://github.com/mlastes1987/brave-saga-psx#brave-saga-ii']],
-    checked: 'December 5, 2026'
-  },
   'ridegear-guybrave': {
     title: 'Ridegear Guybrave',
     body: `<p>English drafts cover 1,898 entries, including main story and town dialogue, menus, and equipment labels. The pilot uses the Lil’ Manster dialogue font with variable-width spacing for 30 English entries.</p><p>Emulator checks verified training, selected Memory Card prompts, and Colosseum screens. The revised local test fixes a loading-screen hang and reaches the briefing room in DuckStation. Full-script insertion is pending.</p>`,
@@ -47,26 +35,6 @@ const projects = {
   }
 };
 const galleries = {
-  'brave-saga': {
-    title: 'Shin Sedai Robot Senki: Brave Saga',
-    pixel: true,
-    shots: [
-      ['brave-saga-english-opening.png', 'Two English lines in the opening crawl, captured during the font test in PCSX-Redux.'],
-      ['brave-saga-title.png', 'The original Japanese PlayStation title screen.'],
-      ['brave-saga-chapter-4-carla.png', 'Carla reports that Gust has gone down to Earth in Chapter 4.'],
-      ['brave-saga-chapter-5-rooftop.png', 'Baan asks Shunpei about his classmates in Chapter 5.'],
-      ['brave-saga-chapter-2-title-card.png', 'The English Chapter 2 title card reads “A Brave’s Mission.”']
-    ]
-  },
-  'brave-saga-ii': {
-    title: 'Brave Saga II',
-    pixel: true,
-    shots: [
-      ['brave-saga-ii-chapter-2.png', 'Chirico speaks in English during a Chapter 2 scene.'],
-      ['brave-saga-ii-chapter-3.png', 'Flash speaks in English during a Chapter 3 scene.'],
-      ['brave-saga-ii-gaigar-claw.png', 'The tutorial weapon menu shows Gaigar Claw in English.']
-    ]
-  },
   'ridegear-guybrave': {
     title: 'Ridegear Guybrave',
     pixel: true,
