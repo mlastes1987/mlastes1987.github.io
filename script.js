@@ -4,9 +4,9 @@
 const projects = {
   'ridegear-guybrave': {
     title: 'Ridegear Guybrave',
-    body: `<p>English test v3 inserts 116 message IDs with proportional lettering from the Lil’ Manster dialogue font. Coverage includes training, the lab return, selected early story and town dialogue, Memory Card prompts, and selected Colosseum text.</p><p>Headless DuckStation testing reached the English lab briefing, Colossus Town, and a live Colosseum match. PCSX-Redux passed the opening loading transition. Drafts cover 1,750 message IDs, 431 executable labels, 52 weapon and shield labels, and 14 graphics entries. Later chapters and many interface elements still need insertion.</p>`,
+    body: `<p>The internal test build includes all 75 drafted batches. It has English text for 5,719 message IDs across the story and game modes, including optional town dialogue, plus 340 message IDs for shops and the lab. It also includes 483 menu and equipment labels and 14 entries on the warning and preview screens. Dialogue uses variable-width lettering from the Lil’ Manster font.</p><p>Headless checks in DuckStation reached Colossus Town, completed a Colosseum match, and confirmed that an item purchase deducted the correct amount. PCSX-Redux also reached town after training. Pilot chatter stored in Gear models still displays in Japanese. Later chapters, other shop types, and the preview sequence still need in-game testing.</p>`,
     links: [['Project progress', 'https://github.com/mlastes1987/ridegear-guybrave-psx']],
-    checked: 'December 7, 2026'
+    checked: 'December 13, 2026'
   },
   odysselya: {
     title: 'Shinseiki Odysselya',
@@ -39,9 +39,10 @@ const galleries = {
     title: 'Ridegear Guybrave',
     pixel: true,
     shots: [
-      ['ridegear-guybrave-v3-lab-briefing.png', 'The English lab briefing after the opening loading screen in test v3.'],
-      ['ridegear-guybrave-training.png', 'Variable-width English dialogue in the opening training scene.'],
-      ['ridegear-guybrave-colosseum.png', 'An English description of Ken’s Ridegear in the Colosseum.']
+      ['ridegear-guybrave-english-lab-briefing.png', 'English dialogue during the lab briefing after training.'],
+      ['ridegear-guybrave-english-options.png', 'English options for sound, Friendly Fire, and camera settings.'],
+      ['ridegear-guybrave-english-colosseum-selection.png', 'The English Gear selection screen in the Colosseum.'],
+      ['ridegear-guybrave-english-item-shop.png', 'The item shop confirms the purchase with 400 meck remaining.']
     ]
   },
   unitron: {
