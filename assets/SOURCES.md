@@ -52,6 +52,11 @@ The earlier captures come from `C:/Odysselya/odysselya2/work/qa/english-preview/
 - `covers/brave-saga.jpg` is the Japanese PlayStation front cover. [LaunchBox image listing](https://gamesdb.launchbox-app.com/games/images/108056-shin-sedai-robot-senki-brave-saga)
 - The two-line font test and title screen come from `C:/bravesaga/work/qa/opening-font/f004000.png` and `C:/bravesaga/work/qa/title-menu/f002100.png`, respectively.
 
+## Startling Odyssey
+
+- `covers/startling-odyssey.png` shows the original Japanese PC Engine CD packaging. [LaunchBox image listing](https://gamesdb.launchbox-app.com/games/images/106814-startling-odyssey)
+- The six `screenshots/startling-odyssey-*.png` captures come from the [project repository](https://github.com/mlastes1987/startling-odyssey-eng/tree/main/screenshots).
+
 ## Illustrations
 
 The Emerald Earth Fire title screen comes from the project’s v0.4-beta emulator capture at `C:/EmeraldEarthFire/docs/images/earth-fire-v0.4-beta/title-screen-v0.4-beta.png`. The favicon is an original SVG letter mark.

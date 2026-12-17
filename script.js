@@ -4,9 +4,9 @@
 const projects = {
   'ridegear-guybrave': {
     title: 'Ridegear Guybrave',
-    body: `<p>The internal test build includes all 75 drafted batches. It has English text for 5,719 message IDs across the story and game modes, including optional town dialogue, plus 340 message IDs for shops and the lab. It also includes 483 menu and equipment labels and 14 entries on the warning and preview screens. Dialogue uses variable-width lettering from the Lil’ Manster font.</p><p>Headless checks in DuckStation reached Colossus Town, completed a Colosseum match, and confirmed that an item purchase deducted the correct amount. PCSX-Redux also reached town after training. Pilot chatter stored in Gear models still displays in Japanese. Later chapters, other shop types, and the preview sequence still need in-game testing.</p>`,
+    body: `<p>The internal test build includes all 75 drafted batches. It has English text for 5,719 message IDs across the story and game modes, including optional town dialogue, plus 340 message IDs for shops and the lab. It also includes 483 menu and equipment labels and 14 entries on the warning and preview screens. Dialogue uses variable-width lettering from the Lil’ Manster font.</p><p>Headless checks in DuckStation reached Colossus Town, completed a Colosseum match, and confirmed that an item purchase deducted the correct amount. PCSX-Redux also reached town after training. Later chapters, other shop types, and the preview sequence still need in-game testing.</p><p>The December 14 internal build adds 881 pilot chatter entries across 16 Gear model dialogue tables. DuckStation showed English chatter in Brave versus Harpy and Cyclope versus Edge, including the inserted weapon name. Alternate and enemy models passed static checks and still need broader in-game testing.</p>`,
     links: [['Project progress', 'https://github.com/mlastes1987/ridegear-guybrave-psx']],
-    checked: 'December 13, 2026'
+    checked: 'December 17, 2026'
   },
   odysselya: {
     title: 'Shinseiki Odysselya',
@@ -27,11 +27,11 @@ const projects = {
     links: [['Shared project page', 'https://github.com/mlastes1987/odysselya-eng#project-status']],
     checked: 'December 5, 2026'
   },
-  unitron: {
-    title: 'Kikou Seiki Unitron',
-    body: `<p>English fan translation in development for the Neo Geo Pocket Color RPG. The preview uses a proportional font adapted from the Shinseiki Odysselya translation.</p><p>The latest local preview covers the main story through Yggdrasil’s core and the Agastia sequence, plus the Albaris Palace visits, Faina’s 50-question quiz, and related town and merchant scenes. The December 3 preview expands optional town conversations with Arkis, Sayaka, Sirius, and Lanza. It also translates more battle and equipment text, partner and Erel support calls, Arena entry and rewards, Link Mode menus and trades, and all 17 main-menu Help pages.</p><p>The December 7 preview translates all seven spirit trials, their reward menus, and Sayaka’s traveling shop dialogue. All 209 new text entries were checked in the ROM, and a headless test confirmed the trial dialogue renders. The reward menus and traveling shop still need an in-game pass.</p><p>The public repository has IPS patch build instructions. The gallery shows earlier preview captures.</p>`,
-    links: [['Project & build instructions', 'https://github.com/mlastes1987/unitron']],
-    checked: 'December 7, 2026'
+  'startling-odyssey': {
+    title: 'Startling Odyssey',
+    body: `<p>English fan translation for PC Engine CD. The working script has 2,718 draft entries across 908 numbered batches, from Alicia through the Seafloor Tower. The latest drafts cover the Water Amulet, the tower guardian, and the Ice Blade.</p><p>The private playable preview covers 14 opening dialogue entries. Beetle PCE checks verified the Lil’ Manster proportional lettering. The gallery shows the opening preview and earlier text tests from the project repository.</p>`,
+    links: [['Project progress & tools', 'https://github.com/mlastes1987/startling-odyssey-eng'], ['Published changelog', 'https://github.com/mlastes1987/startling-odyssey-eng/blob/main/CHANGELOG.md']],
+    checked: 'December 17, 2026'
   }
 };
 const galleries = {
@@ -45,13 +45,16 @@ const galleries = {
       ['ridegear-guybrave-english-item-shop.png', 'The item shop confirms the purchase with 400 meck remaining.']
     ]
   },
-  unitron: {
-    title: 'Kikou Seiki Unitron',
+  'startling-odyssey': {
+    title: 'Startling Odyssey',
     pixel: true,
     shots: [
-      ['unitron-menu.png', 'The translated main menu.'],
-      ['unitron-prologue.png', 'English text in the scrolling prologue.'],
-      ['unitron-battle.png', 'The translated battle command menu and prompt.']
+      ['startling-odyssey-lil-manster-greeting.png', 'Buke greets Saria in Alicia in the proportional-font preview.'],
+      ['startling-odyssey-lil-manster-sophia.png', 'Buke tells Leon that Sophia is due home.'],
+      ['startling-odyssey-lil-manster-earthquakes.png', 'Leon talks about the earthquakes and sets out to see the Elder.'],
+      ['startling-odyssey-alicia-saria.png', 'Buke greets Saria in the earlier opening text test.'],
+      ['startling-odyssey-alicia-leon.png', 'An early English test of Leon’s dialogue in Alicia.'],
+      ['startling-odyssey-alicia-earthquakes.png', 'Leon talks about the earthquakes in the earlier opening test.']
     ]
   },
   odysselya: { title:'Shinseiki Odysselya',pixel:true,shots:[['odysselya-dialogue.png','Koror and Kyle in the sanctuary. English dialogue from a work-in-progress SNES build.'],['odysselya-battle.png','English battle dialogue against a moonlit backdrop. Work in progress.'],['odysselya-exploration.png','Exploring a snowy landscape in the development build.'],['odysselya-equipment.png','English equipment and party menus. Layout and text remain subject to polish.']] },
