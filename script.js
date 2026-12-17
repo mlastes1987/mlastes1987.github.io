@@ -27,12 +27,6 @@ const projects = {
     links: [['Shared project page', 'https://github.com/mlastes1987/odysselya-eng#project-status']],
     checked: 'December 5, 2026'
   },
-  'startling-odyssey': {
-    title: 'Startling Odyssey',
-    body: `<p>English fan translation for PC Engine CD. The working script has 2,718 draft entries across 908 numbered batches, from Alicia through the Seafloor Tower. The latest drafts cover the Water Amulet, the tower guardian, and the Ice Blade.</p><p>The private playable preview covers 14 opening dialogue entries. Beetle PCE checks verified the Lil’ Manster proportional lettering. The gallery shows the opening preview and earlier text tests from the project repository.</p>`,
-    links: [['Project progress & tools', 'https://github.com/mlastes1987/startling-odyssey-eng'], ['Published changelog', 'https://github.com/mlastes1987/startling-odyssey-eng/blob/main/CHANGELOG.md']],
-    checked: 'December 17, 2026'
-  }
 };
 const galleries = {
   'ridegear-guybrave': {
@@ -43,18 +37,6 @@ const galleries = {
       ['ridegear-guybrave-english-options.png', 'English options for sound, Friendly Fire, and camera settings.'],
       ['ridegear-guybrave-english-colosseum-selection.png', 'The English Gear selection screen in the Colosseum.'],
       ['ridegear-guybrave-english-item-shop.png', 'The item shop confirms the purchase with 400 meck remaining.']
-    ]
-  },
-  'startling-odyssey': {
-    title: 'Startling Odyssey',
-    pixel: true,
-    shots: [
-      ['startling-odyssey-lil-manster-greeting.png', 'Buke greets Saria in Alicia in the proportional-font preview.'],
-      ['startling-odyssey-lil-manster-sophia.png', 'Buke tells Leon that Sophia is due home.'],
-      ['startling-odyssey-lil-manster-earthquakes.png', 'Leon talks about the earthquakes and sets out to see the Elder.'],
-      ['startling-odyssey-alicia-saria.png', 'Buke greets Saria in the earlier opening text test.'],
-      ['startling-odyssey-alicia-leon.png', 'An early English test of Leon’s dialogue in Alicia.'],
-      ['startling-odyssey-alicia-earthquakes.png', 'Leon talks about the earthquakes in the earlier opening test.']
     ]
   },
   odysselya: { title:'Shinseiki Odysselya',pixel:true,shots:[['odysselya-dialogue.png','Koror and Kyle in the sanctuary. English dialogue from a work-in-progress SNES build.'],['odysselya-battle.png','English battle dialogue against a moonlit backdrop. Work in progress.'],['odysselya-exploration.png','Exploring a snowy landscape in the development build.'],['odysselya-equipment.png','English equipment and party menus. Layout and text remain subject to polish.']] },
