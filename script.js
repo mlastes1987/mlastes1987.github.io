@@ -2,12 +2,6 @@
 
 // Keep these notes in sync with the visible cards. Status is a dated snapshot.
 const projects = {
-  'ridegear-guybrave': {
-    title: 'Ridegear Guybrave',
-    body: `<p>The internal test build includes all 75 drafted batches. It has English text for 5,719 message IDs across the story and game modes, including optional town dialogue, plus 340 message IDs for shops and the lab. It also includes 483 menu and equipment labels and 14 entries on the warning and preview screens. Dialogue uses variable-width lettering from the Lil’ Manster font.</p><p>Headless checks in DuckStation reached Colossus Town, completed a Colosseum match, and confirmed that an item purchase deducted the correct amount. PCSX-Redux also reached town after training. Later chapters, other shop types, and the preview sequence still need in-game testing.</p><p>The December 14 internal build adds 881 pilot chatter entries across 16 Gear model dialogue tables. DuckStation showed English chatter in Brave versus Harpy and Cyclope versus Edge, including the inserted weapon name. Alternate and enemy models passed static checks and still need broader in-game testing.</p>`,
-    links: [['Project progress', 'https://github.com/mlastes1987/ridegear-guybrave-psx']],
-    checked: 'December 17, 2026'
-  },
   odysselya: {
     title: 'Shinseiki Odysselya',
     body: `<p>The v0.91 public release fixes garbled window borders after saving to the third slot and polishes 19 dialogue entries. The patch includes the English opening, all 5,301 extracted dialogue entries, translated menus, and updated battle cries.</p><p>The v0.91 ZIP includes the BPS patch, complete walkthrough, and labeled 550 BC world map. Apply the patch to a clean, unheadered Japanese copy of Shinseiki Odysselya.</p><p>Press Select+B during free movement to open Assist and adjust random encounters, battle EXP, or gold. Later chapters still need broader playtesting, and some title, chapter, and credits graphics remain in Japanese. The gallery shows development captures. The translation was made with extensive AI assistance, and playtesting feedback is welcome.</p>`,
@@ -29,16 +23,6 @@ const projects = {
   },
 };
 const galleries = {
-  'ridegear-guybrave': {
-    title: 'Ridegear Guybrave',
-    pixel: true,
-    shots: [
-      ['ridegear-guybrave-english-lab-briefing.png', 'English dialogue during the lab briefing after training.'],
-      ['ridegear-guybrave-english-options.png', 'English options for sound, Friendly Fire, and camera settings.'],
-      ['ridegear-guybrave-english-colosseum-selection.png', 'The English Gear selection screen in the Colosseum.'],
-      ['ridegear-guybrave-english-item-shop.png', 'The item shop confirms the purchase with 400 meck remaining.']
-    ]
-  },
   odysselya: { title:'Shinseiki Odysselya',pixel:true,shots:[['odysselya-dialogue.png','Koror and Kyle in the sanctuary. English dialogue from a work-in-progress SNES build.'],['odysselya-battle.png','English battle dialogue against a moonlit backdrop. Work in progress.'],['odysselya-exploration.png','Exploring a snowy landscape in the development build.'],['odysselya-equipment.png','English equipment and party menus. Layout and text remain subject to polish.']] },
   srw: { title:'Super Robot Wars HD',pixel:false,shots:[['srw-prelude.png','English prelude narration as Gilgilgan takes control of the Super Robots.'],['srw-title-screen.png','English logo and faithful menu artwork. PS3 / RPCS3 capture approved November 4, 2026.'],['srw-episode-briefing.png','Episode 1, “Sortie! Super Robot,” and its English mission briefing.']] },
   'odysselya-ii': {
